@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Sercan</title>
+<link>https://sercandumansiz.github.io/</link>
+<description>Sercan</description>
+<language>tr</language>
+<atom:link rel="self" type="application/rss+xml" href="https://sercandumansiz.github.io/feed.xml"/>
+<item>
+<title>test</title>
+<link>https://sercandumansiz.github.io/test/</link>
+<guid>https://sercandumansiz.github.io/test/</guid>
+<pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+<description>&lt;p&gt;test deneme&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Selam</title>
+<link>https://sercandumansiz.github.io/selam/</link>
+<guid>https://sercandumansiz.github.io/selam/</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+<description>&lt;p&gt;Kalem&lt;/p&gt;
+</description>
+</item>
+<item>
+<title>Merhaba</title>
+<link>https://sercandumansiz.github.io/merhaba/</link>
+<guid>https://sercandumansiz.github.io/merhaba/</guid>
+<pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+<description>&lt;p&gt;Kalem&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kalem&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Kalem&lt;/em&gt;&lt;/p&gt;
+</description>
+</item>
+</channel>
+</rss>
